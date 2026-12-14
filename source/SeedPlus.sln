@@ -1,0 +1,18 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.0.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{BC8A1FFA-BEE3-4634-8014-F334798102B3}") = "SeedPlus", "SeedPlus.vcxproj", "{6E377E91-2A38-447E-86E1-BC231EA8FB25}"
+EndProject
+Global
+ GlobalSection(SolutionConfigurationPlatforms) = preSolution
+  Debug|Win32 = Debug|Win32
+  Release|Win32 = Release|Win32
+ EndGlobalSection
+ GlobalSection(ProjectConfigurationPlatforms) = postSolution
+  {6E377E91-2A38-447E-86E1-BC231EA8FB25}.Debug|Win32.ActiveCfg = Debug|Win32
+  {6E377E91-2A38-447E-86E1-BC231EA8FB25}.Debug|Win32.Build.0 = Debug|Win32
+  {6E377E91-2A38-447E-86E1-BC231EA8FB25}.Release|Win32.ActiveCfg = Release|Win32
+  {6E377E91-2A38-447E-86E1-BC231EA8FB25}.Release|Win32.Build.0 = Release|Win32
+ EndGlobalSection
+EndGlobal

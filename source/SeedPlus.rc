@@ -1,0 +1,32 @@
+﻿#include <windows.h>
+#include "AppResources.h"
+
+LANGUAGE LANG_JAPANESE, SUBLANG_DEFAULT
+IDI_ASUKA_SEED_SETTER ICON "assets/AsukaSeedSetter.ico"
+
+1 VERSIONINFO
+ FILEVERSION APP_VERSION_NUMBER
+ PRODUCTVERSION APP_VERSION_NUMBER
+ FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
+ FILEFLAGS 0
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+ FILESUBTYPE 0
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041104B0"
+        BEGIN
+            VALUE "FileDescription", "SeedPlus"
+            VALUE "FileVersion", APP_VERSION_STRING
+            VALUE "InternalName", "SeedPlus"
+            VALUE "OriginalFilename", "SeedPlus.exe"
+            VALUE "ProductName", "SeedPlus"
+            VALUE "ProductVersion", APP_VERSION_STRING
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0411, 1200
+    END
+END
